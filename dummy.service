@@ -1,0 +1,11 @@
+[Unit]
+Description=Dummy Script For Learning
+
+[Service]
+Type=notify
+ExecStart=/bin/bash /your/path/to/the/script/dummy-systemd-service/dummy.sh
+StandardError=journal
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
